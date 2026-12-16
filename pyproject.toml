@@ -18,7 +18,7 @@ classifiers = [
 ]
 dependencies = [
     "mssql-python[pyarrow]>=1.17.0,<2",
-    "pymssql~=2.4.6",
+    "pymssql~=2.4.7",
     "singer-sdk[sql]~=0.55.0b7",
     "sqlalchemy~=2.0",
     "typing-extensions>=4.15.0 ; python_full_version < '3.12'",
