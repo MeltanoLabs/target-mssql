@@ -35,9 +35,9 @@ target-mssql = "target_mssql.target:TargetMSSQL.cli"
 dev = [
     { include-group = "lint" },
     "mypy>=2.4.1",
-    "pyarrow-stubs>=20.0.0.20260819",
+    "pyarrow-stubs>=20.0.0.20261214",
 ]
-lint = ["ruff>=0.17.4"]
+lint = ["ruff>=0.17.7"]
 test = [
     "meltano-tap-countries @ git+https://github.com/meltano/sdk.git@main#subdirectory=packages/meltano-tap-countries",
     "meltano-tap-fundamentals @ git+https://github.com/meltano/sdk.git@main#subdirectory=packages/meltano-tap-fundamentals",
